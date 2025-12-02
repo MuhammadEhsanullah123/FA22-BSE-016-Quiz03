@@ -8,8 +8,8 @@ pipeline {
         }
         stage('Run Python Script') {
             steps {
-                // This command runs the Python script
-                sh 'python3 hello.py'
+                // CHANGED: Use 'bat' for Windows and 'python' instead of 'python3'
+                bat 'python hello.py'
             }
         }
     }
