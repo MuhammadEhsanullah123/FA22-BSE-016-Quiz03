@@ -8,14 +8,14 @@ pipeline {
         }
         stage('Compile') {
             steps {
-                // This command compiles the Java file
-                sh 'javac HelloWorld.java'
+                // CHANGED: Use 'bat' for Windows
+                bat 'javac HelloWorld.java'
             }
         }
         stage('Test and Run') {
             steps {
-                // This command runs the compiled Java class
-                sh 'java HelloWorld'
+                // CHANGED: Use 'bat' for Windows
+                bat 'java HelloWorld'
             }
         }
     }
