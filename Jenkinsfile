@@ -3,25 +3,19 @@ pipeline {
     stages {
         stage('Checkout') {
             steps {
-                echo 'Checking out Java project from main branch...'
+                echo 'Checking out Python project from python-branch...'
             }
         }
-        stage('Compile') {
+        stage('Run Python Script') {
             steps {
-                // This command compiles the Java file
-                sh 'javac HelloWorld.java'
-            }
-        }
-        stage('Test and Run') {
-            steps {
-                // This command runs the compiled Java class
-                sh 'java HelloWorld'
+                // This command runs the Python script
+                sh 'python3 hello.py'
             }
         }
     }
     post {
         always {
-            echo 'Java Pipeline finished.'
+            echo 'Python Pipeline finished.'
         }
     }
 }

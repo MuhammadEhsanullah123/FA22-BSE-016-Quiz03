@@ -1,3 +1,3 @@
-# BSE-016-Quiz03 - Main Branch (Java Project)
+# BSE-016-Quiz03 - Python Branch
 
-This branch contains a simple Java "Hello World" program and a Jenkinsfile to compile and execute it.
+This branch contains a simple pyhton "Hello World" program and a Jenkinsfile to compile and execute it.
